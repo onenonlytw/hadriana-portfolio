@@ -4,6 +4,7 @@ import About from "@/components/About";
 import FeaturedProjects from "@/components/FeaturedProjects";
 import OtherProjects from "@/components/OtherProjects";
 import Skills from "@/components/Skills";
+import Certifications from "@/components/Certifications";
 import Contact from "@/components/Contact";
 import ScrollReveal from "@/components/ScrollReveal";
 
@@ -17,6 +18,7 @@ export default function Home() {
       <FeaturedProjects />
       <OtherProjects />
       <Skills />
+      <Certifications />
       <Contact />
     </>
   );

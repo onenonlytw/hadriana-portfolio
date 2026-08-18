@@ -3,7 +3,7 @@ export default function Contact() {
     <>
       <section className="contact" id="contact">
         <div className="section__inner contact__inner">
-          <p className="section__eyebrow">05 — Contact</p>
+          <p className="section__eyebrow">06 — Contact</p>
           <h2>Have a role that needs both?</h2>
           <p className="contact__sub">
             Open to Data Analyst, Business Intelligence, or Full-Stack
@@ -38,7 +38,7 @@ export default function Contact() {
       <footer className="footer">
         <div className="section__inner footer__inner">
           <span>Hadriana Nurul Pertiwi — Makassar, Indonesia</span>
-          <span>Built with Next.js.</span>
+          <span>Created with ❤️</span>
         </div>
       </footer>
     </>
