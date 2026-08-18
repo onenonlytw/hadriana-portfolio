@@ -66,7 +66,7 @@ export default function Hero() {
               See the work
             </a>
             <a
-              href="/CV_Hadriana_Nurul_Pertiwi.pdf"
+              href="/CV_Hadriana-Nurul-Pertiwi.pdf"
               className="btn btn--ghost"
               download
             >

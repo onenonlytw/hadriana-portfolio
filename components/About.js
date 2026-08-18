@@ -13,7 +13,7 @@ export default function About() {
         <div className="about__grid">
           <p className="about__lead">
             I&apos;m an Informatics Engineering graduate currently working as
-            a Programmer at PT Telkom, where I build and maintain the
+            a Programmer at PT Telkom Infrastruktur Area 4 Makassar, where I build and maintain the
             analytics dashboard leadership relies on. I&apos;m transitioning
             that experience — end-to-end ownership of a data question, from
             raw records to a visualization someone acts on — into a
