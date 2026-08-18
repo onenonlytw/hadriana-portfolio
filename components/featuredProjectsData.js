@@ -22,7 +22,7 @@ const featuredProjects = [
       "Feature updates shipped every few weeks based on stakeholder feedback",
     ],
     conclusion:
-      "The hardest problem wasn't the visualization layer — it was keeping numbers consistent when merging two regions with different underlying structures, including cache-related mismatches between deployed versions. It reinforced that a dashboard is only as trustworthy as the data governance behind it.",
+      "REWANA's core challenge wasn't the dashboard itself — it was turning two regions that had never been reconciled programmatically (KTI and KAL, each with its own sheets and structure) into one trustworthy source of truth. Before this, leadership only saw a combined number once a month, compiled by hand in Excel. Building the merge logic — matching Segment/Product by name, combining AM lists across regions — replaced that manual cycle with something that updates on its own, giving management real-time visibility into revenue and target achievement they'd never had before.",
     stack: ["Next.js", "React", "Express.js", "MySQL", "SQL"],
     link: null,
   },
