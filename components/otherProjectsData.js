@@ -28,7 +28,12 @@ const otherProjects = [
     conclusion:
       "The pattern confirms the historical \"women and children first\" evacuation order — gender was the single strongest factor behind survival odds, stronger than the other variables explored. A good drill in the core EDA workflow: from raw cleaning to turning a chart into a clear narrative.",
     stack: ["Python", "Pandas", "Matplotlib", "Seaborn"],
-    link: "https://github.com/onenonlytw/ExploratoryDataAnalysis-Titanic",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/onenonlytw/ExploratoryDataAnalysis-Titanic"
+      }
+    ]
   },
   {
     id: "topic-modeling",

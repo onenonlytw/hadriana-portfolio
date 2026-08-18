@@ -50,7 +50,12 @@ const featuredProjects = [
     conclusion:
       "The isolation finding is the most useful one for HR decision-making: a \"return to office\" policy doesn't automatically fix social connection. It's a reminder to validate business assumptions against data rather than common sense alone.",
     stack: ["Python", "Pandas", "Power BI", "Seaborn"],
-    link: "https://github.com/onenonlytw/The-Impact-of-Remote-Work-on-Employees-Mental-Health",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/onenonlytw/The-Impact-of-Remote-Work-on-Employees-Mental-Health"
+      }
+    ]
   },
   {
     id: "bike-sharing",
@@ -76,7 +81,16 @@ const featuredProjects = [
     conclusion:
       "Weather and season are the dominant drivers of demand — directly useful for operational planning like bike allocation or low-demand promotions. The casual vs. registered split also shows these are two segments that need different strategies, not one blended approach.",
     stack: ["Python", "Pandas", "Streamlit", "Matplotlib"],
-    link: "https://github.com/onenonlytw/Bike-Sharing-Usage-Patterns-and-Trends",
+    links: [
+      {
+        label: "GitHub",
+        url: "https://github.com/onenonlytw/Bike-Sharing-Usage-Patterns-and-Trends"
+      },
+      {
+        label: "Live Dashboard",
+        url: "https://bikes-sharing-analysis.streamlit.app"
+      }
+    ]
   },
 ];
 

@@ -6,13 +6,13 @@ export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
     if (!project) return;
     function handleKey(e) {
-        if (e.key === "Escape") onClose();
+      if (e.key === "Escape") onClose();
     }
     document.addEventListener("keydown", handleKey);
     document.body.style.overflow = "hidden";
     return () => {
-        document.removeEventListener("keydown", handleKey);
-        document.body.style.overflow = "";
+      document.removeEventListener("keydown", handleKey);
+      document.body.style.overflow = "";
     };
   }, [project, onClose]);
 
@@ -68,15 +68,20 @@ export default function ProjectModal({ project, onClose }) {
             <span key={s}>{s}</span>
           ))}
         </div>
-        {project.link && (
-          <a
-            href={project.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="case__link"
-          >
-            View on GitHub →
-          </a>
+        {project.links && project.links.length > 0 && (
+          <div className="case__links">
+            {project.links.map((l) => (
+              <a
+                key={l.url}
+                href={l.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="case__link"
+              >
+                {l.label} →
+              </a>
+            ))}
+          </div>
         )}
       </div>
     </div>

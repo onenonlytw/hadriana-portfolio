@@ -51,15 +51,20 @@ export default function FeaturedProjects() {
                   <span key={s}>{s}</span>
                 ))}
               </div>
-              {p.link && (
-                <a
-                  href={p.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="case__link"
-                >
-                  View on GitHub →
-                </a>
+              {p.links && p.links.length > 0 && (
+                <div className="case__links">
+                  {p.links.map((l) => (
+                    <a
+                      key={l.url}
+                      href={l.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="case__link"
+                    >
+                      {l.label} →
+                    </a>
+                  ))}
+                </div>
               )}
             </div>
           </article>
