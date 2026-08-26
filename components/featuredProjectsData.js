@@ -9,7 +9,7 @@ const featuredProjects = [
     mediaSrc: "/rewana.png",
     mediaType: "image",
     brief:
-      "A multi-region BI dashboard (KTI, KAL, and a merged Area view) senior management uses to track revenue, deployment status, and target achievement across 10,000+ customer records — replacing a monthly recap that used to be compiled by hand in Excel.",
+      "An internal BI dashboard (KTI, KAL, and a merged Area view) my unit's leadership at PT Telkom Infrastruktur Area 4 Makassar uses to track revenue, deployment status, and target achievement across 10,000+ customer records — replacing a monthly recap that used to be compiled by hand in Excel.",
     analysis: [
       "Integrated data from two sources — Google Sheets (via Apps Script) and manual Excel uploads — into one consistent system",
       "Built cross-region merge logic: summing Segment/Product figures by exact name match, concatenating AM lists across regions",

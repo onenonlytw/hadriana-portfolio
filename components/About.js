@@ -14,7 +14,7 @@ export default function About() {
           <p className="about__lead">
             I&apos;m an Informatics Engineering graduate currently working as
             a Programmer at PT Telkom Infrastruktur Area 4 Makassar, where I maintain and extend the
-            analytics dashboard leadership relies on. I&apos;m transitioning
+            internal analytics dashboard my unit's leadership relies on. I&apos;m transitioning
             that experience — end-to-end ownership of a data question, from
             raw records to a visualization someone acts on — into a
             dedicated Data Analyst role.
