@@ -57,7 +57,7 @@ export default function Hero() {
           </h1>
           <p className="hero__sub">
             Hadriana Nurul Pertiwi — a year of hands-on BI experience
-            building the dashboard senior management uses to track 10,000+
+            maintaining and extending the dashboard senior management uses to track 10,000+
             customer records, backed by a full-stack engineering background
             and a BNSP data science certification.
           </p>
